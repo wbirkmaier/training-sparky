@@ -1,0 +1,21 @@
+// Sanitized example. Replace all placeholders. No secrets in this repo.
+// A loopback relay serves the local inference provider; model IDs below
+// are lab aliases. The provider entry intentionally omits any API key:
+// read it at runtime from a secret store, never from this file.
+{
+  "provider": {
+    "local-inference": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Local inference relay",
+      "options": {
+        "baseURL": "http://127.0.0.1:18102/v1"
+        // "apiKey": "<read at runtime from secret store>"
+      },
+      "models": {
+        "model-a": { "name": "Model A (MoE, 32K context)", "limit": { "context": 32768, "output": 8192 } },
+        "model-b": { "name": "Model B (64K server, 48K context + 8K output client ceiling)", "limit": { "context": 49152, "output": 8192 } },
+        "model-c": { "name": "Model C (served, not default)", "limit": { "context": 32768, "output": 8192 } }
+      }
+    }
+  }
+}

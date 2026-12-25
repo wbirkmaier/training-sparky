@@ -1,0 +1,11 @@
+*.key
+*.pem
+.env
+.env.*
+!.env.example
+**/*.jsonl
+**/secrets/**
+*.log
+.DS_Store
+# Local ICM workspace state: not published
+workspace/

@@ -1,0 +1,13 @@
+# Sanitized vLLM example for the Qwen-family MoE production default.
+# Values are the verified defaults; bind loopback only.
+#   served-model-name: model-a
+#   quantization: nvfp4 (NVIDIA NVFP4 weights)
+#   max-model-len: 32768
+#   gpu-memory-utilization / KV cache: 4 GiB FP8 KV cache
+#   max-num-seqs: 4
+#   speculative: MTP, 3 draft tokens (FAST MTP3)
+#   host: 127.0.0.1 (loopback only; never expose raw model ports)
+#
+# Model path, image digest, and host-specific paths are intentionally
+# omitted. Pin the exact image digest and weight revision in your own
+# private deployment record; do not redistribute third-party weights.
